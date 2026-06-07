@@ -4,7 +4,7 @@
 
 [中文文档](docs/zh-CN/README.md) · [Preview Gallery](docs/previews/README.md) · [Releases](https://github.com/colorAi/H-SET-Infinite-Canvas/releases)
 
-**Repository version:** 2.1.1
+**Repository version:** 2.1.2
 
 ![H-SET Infinite Canvas workspace](docs/previews/images/00-workbench-overview.png)
 
@@ -12,7 +12,7 @@
 
 H-SET Infinite Canvas helps creative teams move from an idea to a visual production plan inside one desktop workspace. It brings script writing, storyboard breakdown, media assets, AI prompts, image generation, video generation, team material libraries, and project archives into a zoomable canvas.
 
-This repository is used for client distribution, product documentation, and screenshots. It is not an open-source code repository. Source code, internal implementation details, and commercial logic are not published here.
+This repository is used for client distribution, product screenshots, and download notes. It is not an open-source code repository. Source code, internal implementation details, and commercial logic are not published here. The source may become public someday; stay tuned. Individuals or teams who want to modify H-SET Infinite Canvas into their own product can contact the author to purchase a license.
 
 ## What It Is For
 
@@ -73,11 +73,13 @@ The backend supports account login, team creation, member management, generation
 
 ## Download
 
-Download the latest client from [GitHub Releases](https://github.com/colorAi/H-SET-Infinite-Canvas/releases).
+Download the latest client from [GitHub Releases](https://github.com/colorAi/H-SET-Infinite-Canvas/releases), or use the Quark Cloud Drive mirror when GitHub downloads are inconvenient.
 
 - macOS and Windows builds are provided according to each release.
 - Install the client following your operating system prompts.
 - On first launch, configure your project directory, asset library directory, and AI service settings.
+- Quark Cloud Drive: [https://pan.quark.cn/s/57af0a307540](https://pan.quark.cn/s/57af0a307540)
+- Extraction code: `4BUA`
 
 ## Documentation
 
@@ -93,6 +95,6 @@ Join the QQ group to discuss workflows, product usage, AI visual production, and
 
 ## License And Source Code
 
-H-SET Infinite Canvas is closed-source client software. Screenshots, documents, installers, and brand materials in this repository are provided only for download, product display, and usage reference.
+H-SET Infinite Canvas is closed-source client software. This repository is used only for client releases, product screenshots, and download notes. The source code, internal implementation, and commercial logic are not published here yet.
 
-For secondary development, commercial licensing, or source-code licensing, please find the author information inside the application and contact the author.
+The source may become public someday; stay tuned. For secondary modification, commercial licensing, source-code licensing, or turning H-SET Infinite Canvas into your own product, please find the author information inside the application and contact the author to purchase authorization.
