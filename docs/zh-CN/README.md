@@ -4,7 +4,7 @@
 
 [English](../../README.md) · [预览图列表](../previews/README.md) · [下载客户端](https://github.com/colorAi/H-SET-Infinite-Canvas/releases)
 
-**仓库版本：** 2.1.0
+**仓库版本：** 2.1.1
 
 ![幻影片场工作台预览](../previews/images/00-workbench-overview.png)
 
@@ -179,6 +179,12 @@ H-SET Infinite Canvas（幻影片场）把脚本创作、分镜拆解、素材�
 - [能力摘要原文](capability-summary.md)
 - [English README](../../README.md)
 - [版本号](../../VERSION)
+
+## 进群交流
+
+欢迎加入 QQ 群交流使用经验、工作流搭建、AI 视觉生产方法和版本更新信息。
+
+<img src="../community/qq-group.png" alt="H-SET Infinite Canvas QQ 群二维码" width="260">
 
 ## 授权说明
 

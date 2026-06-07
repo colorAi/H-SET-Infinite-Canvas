@@ -4,7 +4,7 @@
 
 [中文文档](docs/zh-CN/README.md) · [Preview Gallery](docs/previews/README.md) · [Releases](https://github.com/colorAi/H-SET-Infinite-Canvas/releases)
 
-**Repository version:** 2.1.0
+**Repository version:** 2.1.1
 
 ![H-SET Infinite Canvas workspace](docs/previews/images/00-workbench-overview.png)
 
@@ -84,6 +84,12 @@ Download the latest client from [GitHub Releases](https://github.com/colorAi/H-S
 - [中文说明](docs/zh-CN/README.md)
 - [Preview Gallery](docs/previews/README.md)
 - [Version](VERSION)
+
+## Community
+
+Join the QQ group to discuss workflows, product usage, AI visual production, and release updates with other users.
+
+<img src="docs/community/qq-group.png" alt="H-SET Infinite Canvas QQ group QR code" width="260">
 
 ## License And Source Code
 
